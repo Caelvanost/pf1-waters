@@ -1,3 +1,10 @@
+## Non publié — 2026-12-06 — Documentation et mémoire
+
+- Création d'AGENTS.md et de la documentation structurée dans docs/ (audit, mémoire, architecture, décisions, exigences, feuille de route, problèmes, reprise, tests et conventions).
+- Réécriture du README général ; contenu précédent intégralement archivé dans [docs/HISTORICAL_README.md](docs/HISTORICAL_README.md).
+- Ajout de .gitignore pour les artefacts locaux, secrets et données d'agents.
+- Aucun changement fonctionnel, aucun changement de manifeste ou de version. La release installable demeure v1.6.1.
+
 ## v1.6.1
 
 - Correction des actions Modifier, Configurer profondeur de lumière et Supprimer dans le gestionnaire : actions natives DialogV2, sans clic simulé sur Fermer.

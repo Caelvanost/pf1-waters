@@ -1,0 +1,32 @@
+# Local build products and scratch files
+/dist/
+/node_modules/
+/coverage/
+*.zip
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+# Local IDE and agent state (AGENTS.md and docs/ are intentionally tracked)
+.vscode/
+.idea/
+.codex/
+.chatgpt/
+.claude/
+# Credentials and private/local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+credentials.json
+secrets.json
+# Foundry local data and diagnostic exports
+/Data/
+/Config/
+/Logs/
+/worlds/
+/diagnostics/
+/local/
